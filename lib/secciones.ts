@@ -17,4 +17,7 @@ export const SECCIONES: Seccion[] = [
     ],
   },
   { href: "/nails", nombre: "Uñas", descripcion: "Nuestras uñas e ideas de la semana" },
+  { href: "/recos", nombre: "Recos", descripcion: "Música, series, compras y más" },
+  { href: "/muro", nombre: "El muro", descripcion: "Fotos y links" },
+  { href: "/sorpresa", nombre: "Sorpresa", descripcion: "En proceso" },
 ];
