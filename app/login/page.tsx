@@ -17,18 +17,18 @@ export default async function Login({ searchParams }: { searchParams: Promise<{ 
   const listo = process.env.NEXT_PUBLIC_SUPABASE_URL && process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY;
 
   return (
-    <main>
-      <Link href="/">← Volver</Link>
-      <h1>¿Quién anda ahí?</h1>
+    <main className="pila entrada">
+      <Link href="/" className="volver">← Inicio</Link>
+      <h1>Entrar</h1>
       {listo ? (
-        <form action={entrar}>
-          <p><label>Usuario <input name="usuario" autoComplete="username" required /></label></p>
-          <p><label>Clave <input name="clave" type="password" autoComplete="current-password" required /></label></p>
-          <button>Entrar</button>
-          {error && <p role="alert">Nop, no pudiste entrar. Revisa el usuario y la clave.</p>}
+        <form action={entrar} className="tarjeta pila">
+          <label className="campo">Usuario <input name="usuario" autoComplete="username" autoCapitalize="none" autoCorrect="off" spellCheck={false} required /></label>
+          <label className="campo">Clave <input name="clave" type="password" autoComplete="current-password" required /></label>
+          {error && <p role="alert" className="aviso">Usuario o clave incorrectos.</p>}
+          <button className="ancho">Entrar</button>
         </form>
       ) : (
-        <p>Falta conectar Supabase (mira .env.example).</p>
+        <p className="tarjeta">Falta conectar Supabase (mira .env.example).</p>
       )}
     </main>
   );

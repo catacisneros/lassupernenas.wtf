@@ -1,11 +1,8 @@
-import Link from "next/link";
-
 export default function EnProceso({ titulo }: { titulo: string }) {
   return (
-    <main>
-      <Link href="/">← Volver</Link>
+    <main className="pila">
       <h1>{titulo}</h1>
-      <p>Esto todavía está en proceso, ténganme paciencia 🫠</p>
+      <p className="tarjeta">En proceso.</p>
     </main>
   );
 }
