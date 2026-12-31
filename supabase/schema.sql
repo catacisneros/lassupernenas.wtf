@@ -68,4 +68,4 @@ create policy "subir fotos" on storage.objects for insert to authenticated
   with check (bucket_id = 'fotos' and public.es_supernena() and (storage.foldername(name))[1] = auth.uid()::text);
 
 -- Después de crear los 3 usuarios en Authentication > Users, corre esto por cada persona:
--- insert into public.perfiles (id, nombre) select id, 'Apodo' from auth.users where email = 'correo@ejemplo.com';
+-- insert into public.perfiles (id, nombre) select id, 'Apodo' from auth.users where email = 'usuario@lassupernenas.wtf';
