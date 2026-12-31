@@ -1,13 +1,14 @@
 import Link from "next/link";
+import Carrusel from "./carrusel";
 
-// Para cambiar la foto: pon el archivo en /public y actualiza este nombre.
-const FOTO = "/foto.svg";
+// Para cambiar las fotos: pon los archivos en /public y actualiza esta lista.
+const FOTOS = ["/lassupernenas1.png", "/lassupernenas2.png", "/lassupernenas3.png"];
 
 export default function Inicio() {
   return (
     <main>
       <h1>las supernenas</h1>
-      <img src={FOTO} alt="Foto grupal de las supernenas" width={600} style={{ maxWidth: "100%" }} />
+      <Carrusel fotos={FOTOS} />
       <nav>
         <ul>
           <li><Link href="/travel">Viajecitos</Link></li>
